@@ -1,8 +1,4 @@
-Читать сверху вниз
-
-        |
-
-        v
+vv Читать сверху вниз vv
 
 [Пару слов](https://github.com/LlimaV10/doom-nukem_v2/wiki/)
 
